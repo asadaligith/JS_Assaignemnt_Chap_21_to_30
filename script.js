@@ -74,3 +74,58 @@ console.log("Math.ceil result:", num3);
 // **********************  Start *********************** //
 
 // Generating Random Numbers
+// 1. Write a code to generate and print a random number between 0 and 1
+
+let randomNum = Math.random();
+console.log("Random number between 0 and 1:", randomNum);
+
+// 2. Write a code to generate and print a random whole number between 1 and 10.
+
+let randomWholeNum = Math.random();
+randomWholeNum = Math.floor(randomWholeNum * 10) + 1;
+console.log("Random whole number between 1 and 10:", randomWholeNum);
+
+// 3. Converting Strings to Integers and Decimals
+
+let strNum = "42";
+let intNum = parseInt(strNum);
+console.log("Converted integer:", intNum);
+
+let floatNum = parseFloat("3.14");
+console.log("Converted float:", floatNum);
+
+// ***********************  End *********************** //
+
+// **********************  Start *********************** //
+// Converting Strings to Numbers and Numbers to Strings
+
+// 1. let num = 250; Write a code to convert num to a string and print it
+
+let num4 = 250;
+let strFromNum = num4.toString();
+console.log("Converted string:", strFromNum);
+
+// 2. let strNum = "45.67"; Write a code to convert strNum to a number using Number() and print it.
+
+let strNum2 = "45.67";
+let numFromStr = Number(strNum2);
+console.log("Converted number using Number():", numFromStr);
+
+// 3. let num = 5.6789; Write a code to round num to 2 decimal places and print it.
+
+let num5 = 5.6789;
+let roundedNum = num5.toFixed(2);
+console.log("Rounded number to 2 decimal places:", roundedNum);
+
+// 4. let num = 3.1415926535; Write a code to limit num to 4 decimal places and print it.
+
+let num6 = 3.1415926535;
+let limitedDecimalNum = num6.toFixed(4);
+console.log("Number limited to 4 decimal places:", limitedDecimalNum);
+
+// ***********************  End *********************** //
+
+// *********************** Complete *********************** //
+
+
+
